@@ -1,0 +1,27 @@
+docs/
+material/
+refs/
+_old/
+Copia de */
+Backup_old/
+node_modules/
+dev/release/
+dev/app.nw
+.vs/
+.vscode/
+.idea/
+**/*.user
+*.suo
+*.sln.docstates
+*.sublime-workspace
+*.swp
+*~
+~$*
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+[Tt]emp/
+[Tt]mp/
