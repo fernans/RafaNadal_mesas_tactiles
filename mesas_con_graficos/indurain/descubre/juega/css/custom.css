@@ -1,0 +1,40 @@
+.quesito {
+    position: absolute;
+    width: 299px; /* 18%; */
+    height: 298px; /* 31.6%; */
+    color: black;
+    background-size: cover;
+    transform-origin: 0% 100%;
+}
+
+.quesito.acierto {
+    background-image: url(../media/ACERTAR.png);
+}
+
+.quesito.fallo {
+    background-image: url(../media/FALLAR.png);
+}
+
+/* PREGUNTAS */
+.pregunta, .pregunta img {
+    width: 100%;
+    height: 100%;
+}
+
+.pregunta .respuesta {
+    position: absolute;
+    width: 30%;
+    height: 6%;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.pregunta .respuesta.correcta {
+    background-image: url(../media/tic_correcto.png);
+}
+
+.pregunta .respuesta.fallo {
+    background-image: url(../media/cross_incorrectpo.png);
+}
+
+

@@ -1,0 +1,28 @@
+.historia.barra {
+    width: 100%;
+    height: 6%;
+}
+.historia.seccion {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 40%; 
+}
+.historia.seccion.up .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.historia .item {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    text-align: center;
+    vertical-align: center;
+}
+
+.historia .item.hueco {
+    width: 100%;
+    visibility: hidden;
+}

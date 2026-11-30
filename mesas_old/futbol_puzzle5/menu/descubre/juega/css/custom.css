@@ -1,0 +1,23 @@
+.titulo {
+    color:black;
+}
+
+.canvas {
+    background-color: darkgrey;
+    border-radius: 20px;
+    border: 5px solid tomato;
+}
+
+.pieza {
+    position: absolute;
+    background-image: url(../media/puzzle.png);
+    background-repeat: no-repeat;
+    background-position: -00px -00px;
+}
+
+.reloj {
+    background-color: gainsboro;
+    color: black;
+    padding: 5px 30px;
+    border: solid 1px black;
+}

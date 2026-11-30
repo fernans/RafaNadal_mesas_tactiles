@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="window.location='../index.html';"></div>
+        
+        <div class="historia seccion up">
+            <div class="item" href="items/item1.html">
+                <h5>1</h5>
+            </div>
+            <div class="item hueco"></div>
+            <div class="item" href="items/item2.png">
+                <h5>3</h5>
+            </div>
+            <div class="item hueco"></div>
+            <div class="item" href="items/item3.mp4">
+                <h5>5</h5>
+            </div>
+            <div class="item hueco"></div>
+            <div class="item" href="items/item1.html">
+                <h5>7</h5>
+            </div>
+            <div class="item hueco"></div>
+        </div>
+        <div class="historia barra"></div>
+        <div class="historia seccion down">
+            <div class="item hueco"></div>
+            <div class="item" href="items/item1.html">
+                <h5>2</h5>
+            </div>
+            <div class="item hueco"></div>
+            <div class="item" href="items/item1.html">
+                <h5>4</h5>
+            </div>
+            <div class="item hueco"></div>
+            <div class="item" href="items/item1.html">
+                <h5>6</h5>
+            </div>
+            <div class="item hueco"></div>
+            <div class="item" href="items/item1.html">
+                <h5>8</h5>
+            </div>
+        </div>
+    </div>
+    
+    <div class="pagina modal" id="contenido" >
+        <div class="contenido">
+            <object></object>
+        </div>
+        <div class="close"></div>
+    </div>
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+    <script>
+        $(function() {
+            var ventana=$("#contenido");
+            var contenido=ventana.find(".contenido");
+            var object=contenido.find("object");
+            
+            object.detach();
+            ventana.hide();
+            
+            $("#contenido .close").click(function(){
+                ventana.hide();
+                object.remove();
+            });
+            
+            $(".item").not("hueco").click(function(){
+                var href=$(this).attr("href");
+                if (href==undefined) return;
+                
+                object.attr("data",href);
+                
+                contenido.append(object);
+                ventana.show();
+            });
+        });
+    </script>
+    
+</html>

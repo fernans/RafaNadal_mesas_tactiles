@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="volver();"></div>
+        
+        <div class="bloque centrado canvas" style="width: 408px; height:308px; top:46%;">
+            <!-- SE CREAN POR CODIGO
+                <div class="pieza" id="1"></div>
+            !-->
+        </div>
+        
+        <div class="bloque tcentrado reloj" style="left:50%; top:80%"></div>
+        
+        <div class="pagina modal" id="timeout" >
+            <div class="contenido" style="height:auto; top:0%;">
+                <img src="media/time_over.png">
+            </div>
+            <div class="close"></div>
+        </div>
+        
+        <div class="pagina modal" id="completado" >
+            <div class="contenido" style="height:auto; top:0%;">
+                <img src="media/completo.png">
+            </div>
+            <div class="close"></div>
+        </div>
+        
+    </div>
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+
+</html>

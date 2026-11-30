@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="../../css/styles.css">
+
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" id="bienvenido" style="background-image: url(media/descubre.png)">
+        <div class="bloque" id="volver" onclick="window.location='../index.html';"></div>
+        
+        <div class="bloque tcentrado link" href="curiosidades/index.html" style="left:30%; top:50%; width:35%; height: 30%;">
+            <h5>SABIAS QUE...?</h5>
+        </div>
+        <div class="bloque tcentrado link" href="juego/index.html" style="left:72%; top:50%;  width:35%; height: 30%;">
+            <h5>JUEGA</h5>
+        </div>
+    </div>
+</body>
+    
+    <script src="../../js/jquery.min.js"></script>
+    <script>
+        $(function(){
+            $(".link").click(function(){
+                var href=$(this).attr("href");
+                if (href!=undefined) window.location=href;
+            });
+        });
+    </script>
+
+</html>

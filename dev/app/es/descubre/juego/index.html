@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="../../../css/styles.css">
+    <link rel="stylesheet" href="../../../css/juego.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" id="bienvenido" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="volver();"></div>
+        
+        <div class="quesito" style="left:33.5%; top:-16%;"><h5>1</h5></div>
+        <div class="quesito" style="left:56%; top:23%;"><h5>2</h5></div>
+        <div class="quesito" style="left:33.5%; top:62%;"><h5>3</h5></div>
+        <div class="quesito" style="left:11%; top:23%;"><h5>4</h5></div>
+    </div>
+</body>
+    
+    <script src="../../../js/jquery.min.js"></script>
+    <script>
+        $(function(){
+            var juego=localStorage.juego;
+            // init game global vars
+            if (juego==undefined) {
+                var totalPreguntas=20;
+                juego={
+                    pendientes: 4,
+                    activa: -1,
+                    acierto: [],
+                    fallo: [],
+                    random: []
+                };
+                // elegir random
+                var preguntas=[];   for (var i=0;i<totalPreguntas;i++) preguntas.push(i+1);
+                for (var i=0;i<juego.pendientes;i++) {
+                    var r=Math.floor(Math.random()*preguntas.length);
+                    juego.random.push(preguntas.splice(r,1)[0]);
+                }
+                localStorage.setItem("juego",JSON.stringify(juego));
+            } else juego=JSON.parse(juego);
+            
+            //alert("here: "+JSON.stringify(juego));
+            
+            // mostrar estado de las preguntas
+            for (var i=0;i<juego.acierto.length;i++) {
+                $(".quesito").eq(juego.acierto[i]-1).addClass("acierto");
+            }
+            for (var i=0;i<juego.fallo.length;i++) {
+                $(".quesito").eq(juego.fallo[i]-1).addClass("fallo");
+            }
+            
+            if (juego.pendientes==0) {
+                setTimeout(volver,3000);
+            } else {
+                $(".quesito").click(function(){
+                    if ($(this).is(".acierto") || $(this).is(".fallo")) return;
+                    var index=$(this).index();
+                    // elegir pregunta
+                    var pregunta=juego.random[index-1];
+                    juego.activa=index;
+                    localStorage.setItem("juego",JSON.stringify(juego));
+                    //alert("quesito: "+$(this).index()+"  pregunta: "+pregunta);
+                    window.location="items/item"+pregunta+".html";
+                });
+            }
+        });
+
+        function volver() {
+            localStorage.removeItem("juego");
+            window.location='../index.html';
+        }
+    </script>
+
+</html>

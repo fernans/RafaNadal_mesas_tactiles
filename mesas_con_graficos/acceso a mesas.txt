@@ -1,0 +1,73 @@
+Acceso a las mesas
+===================
+Para acceder a las mesas, se podrá hacer por remoto, usando VNC.
+
+Todas tienen instalado VNC
+acceder con su IP correspondiente,
+si el VNC lo instaló BGL, será al pueto 8909 (contraseña "XXX-XXX-XXX (password)")
+si el VNC lo instalamos nosotros, puerto estandar (contraseña "XXX-XXX-XXX (password)")
+
+Todas tienen acceso al PC de REMO (como repositorio)
+acceder con su IP (XXX-XXX-XXX (private IP)), con usuario "XXX-XXX-XXX (username)" / "XXX-XXX-XXX (password)"
+Ahi se tiene una carpeta XXX-XXX-XXX (external path) con backup de todas las mesas.
+
+
+
+Planta superior:
+=================
+
+Rafa Nadal
+(al fondo a la izquierda)
+  IP: XXX-XXX-XXX (private IP)
+
+Movistar
+(al fondo a la derecha)
+  IP: XXX-XXX-XXX (private IP)
+
+Fundacion
+(al fondo, rincon a la derecha)
+  IP: XXX-XXX-XXX (private IP)
+
+
+
+Planta inferior:
+=================
+
+Indurain
+(entre las bicis y el funtbol, junto al pulsometro)
+  IP: XXX-XXX-XXX (private IP)
+
+CapacidadMental
+(grande pegada al expositor central, camisetas)
+  IP: XXX-XXX-XXX (private IP)
+
+
+Tablets Grandes.
+(expositor central, lado de bicicletas)
+..de iquierda a derecha...  (tienen un cartel luminos junto a cada una)
+
+Baloncesto
+  IP: XXX-XXX-XXX (private IP)
+Futbol
+  IP: XXX-XXX-XXX (private IP)
+Rugby
+  IP: XXX-XXX-XXX (private IP)
+Atletismo
+  IP: XXX-XXX-XXX (private IP)
+
+
+Tables Pequeñas.
+(expositor dentral, lado del rocodromo-XXX-XXX-XXX (private domain))
+...de izquierda a derecha..
+[comprobar si la ip es correcta al acceder, se pueden haber intercambiado las tablets de posicion]
+
+Protagonistas
+  IP: XXX-XXX-XXX (private IP)
+Grandes momentos 1
+  IP: XXX-XXX-XXX (private IP)
+Grandes momentos 2
+  IP: XXX-XXX-XXX (private IP)
+Grandes momentos 3
+  IP: XXX-XXX-XXX (private IP)
+Valores del Deporte
+  IP: XXX-XXX-XXX (private IP)

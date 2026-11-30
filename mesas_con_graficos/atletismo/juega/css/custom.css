@@ -1,0 +1,77 @@
+.titulo {
+    color:black;
+}
+
+.canvas {
+
+}
+
+body {
+    font-family: customFont;
+    font-size: 36pt;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: customFont;
+    src: url(../media/TJEVOLETTEA-THIN.OTF);
+}
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+    height: 100%;
+}
+.vflex {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+.container3d {
+    width: 90px;
+    height: 90px;
+    position: relative;
+    perspective: 800px;
+}
+
+.pieza {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+}
+
+.pieza div {
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.front {
+    transform: rotateY(180deg);
+    background-size: contain;
+}
+
+.back {
+    background-image: url(../media/carta.png);
+    background-size: contain;
+}
+
+.pieza.flipped {
+    transform: rotateY(180deg);
+}
+
+.pieza.acertada {
+
+    background-color: beige;
+    opacity: 0.4;
+}
+
+.reloj {
+    color: white;
+}

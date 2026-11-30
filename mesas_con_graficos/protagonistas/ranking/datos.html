@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="window.location='ranking.html'"></div>
+        
+        <div class="bloque tcentrado" style="left:50%; top:30%;">
+            <div class="formulario">
+                <h1>Introduce tus datos</h1>
+                <div style="text-align: right;">
+                    <div class="item">Nombre: <input type="text" size="15" maxlength="15" id="nombre"></div>
+                    <div class="item">Nacionalidad: <input type="text" size="15" maxlength="15" id="pais"></div>
+                    <div class="item">Edad: <input type="number" min="0" max="99" maxlength="3" id="edad"></div>
+                    <div class="item">E-mail: <input type="email" size="15" maxlength="30" id="mail"></div>
+                </div>
+                <div>
+                    <div class="button" id="cancelar">Cancelar</div>
+                    <div class="button" id="aceptar">Aceptar</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bloque teclado" style="left:50%; top:75%;">
+            <div class="linea">
+                <div class="tecla">1</div>
+                <div class="tecla">2</div>
+                <div class="tecla">3</div>
+                <div class="tecla">4</div>
+                <div class="tecla">5</div>
+                <div class="tecla">6</div>
+                <div class="tecla">7</div>
+                <div class="tecla">8</div>
+                <div class="tecla">9</div>
+                <div class="tecla">0</div>
+                <div class="tecla" charcode="borrar"><-</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">q</div>
+                <div class="tecla">w</div>
+                <div class="tecla">e</div>
+                <div class="tecla">r</div>
+                <div class="tecla">t</div>
+                <div class="tecla">y</div>
+                <div class="tecla">u</div>
+                <div class="tecla">i</div>
+                <div class="tecla">o</div>
+                <div class="tecla">p</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">a</div>
+                <div class="tecla">s</div>
+                <div class="tecla">d</div>
+                <div class="tecla">f</div>
+                <div class="tecla">g</div>
+                <div class="tecla">h</div>
+                <div class="tecla">j</div>
+                <div class="tecla">k</div>
+                <div class="tecla">l</div>
+                <div class="tecla">@</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">z</div>
+                <div class="tecla">x</div>
+                <div class="tecla">c</div>
+                <div class="tecla">v</div>
+                <div class="tecla">b</div>
+                <div class="tecla">n</div>
+                <div class="tecla">m</div>
+                <div class="tecla">,</div>
+                <div class="tecla">.</div>
+                <div class="tecla">-</div>
+            </div>
+        </div>
+    </div>
+        
+    <div class="pagina modal" id="contenido" >
+        <div class="contenido">
+            <div id="mensaje"></div>
+        </div>
+        <div class="close"></div>
+    </div>
+        
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+    <script src="js/datos.js"></script>
+</html>

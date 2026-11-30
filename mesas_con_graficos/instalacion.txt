@@ -1,0 +1,18 @@
+copiar cada carpeta (ej: ciclismo_capmental)
+directamente en c:\
+y renombrar como "mesa"
+(ej: c:\mesa)
+
+copiar la carpeta bin
+directamente en c:
+(ej: c:\bin)
+
+opcional:
+copiar run.bat directamente en c: (ej: c:\run.bat)
+servirá para lanzarlo como programa en inicio (metodo normal)
+
+opcional: (kiosko)
+el comando para ejecutar el contenido en modo kiosko será:
+(el mismo que está incluido en el run.bat)
+c:\bin\nw.exe c:\mesa\.
+

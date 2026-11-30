@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="window.location='../index.html';"></div>
+        
+        <div class="multimedia seccion">
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item2.png"></div>
+            <div class="item" href="items/item3.png"></div>
+            <div class="item" href="items/item4.png"></div>
+            <div class="item" href="items/item5.png"></div>
+            <div class="item" href="items/item6.png"></div>
+            <div class="item" href="items/item7.png"></div>
+            <div class="item" href="items/item8.png"></div>
+        </div>
+        
+    </div>
+    
+    <div class="pagina modal" id="contenido" >
+        <div class="contenido">
+        </div>
+        <div class="close"></div>
+    </div>
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+	<script src="/js/reset.js"></script>
+    <script>
+        $(function() {
+			reset();
+			
+            var ventana=$("#contenido");
+            var contenido=ventana.find(".contenido");
+            var object;
+            
+            ventana.hide();
+            
+            $("#contenido .close").click(function(){
+                ventana.hide();
+                object.remove();
+				
+				reset();
+            });
+            
+            $(".item").not("hueco").click(function(){
+                var href=$(this).attr("href");
+                if (href==undefined) return;
+                
+                object=$("<object></object>");
+                object.attr("data",href);
+                
+                contenido.append(object);
+                ventana.show();
+				
+				reset();
+            });
+        });
+    </script>
+    
+</html>

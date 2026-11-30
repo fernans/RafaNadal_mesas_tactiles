@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="volver();"></div>
+        
+        <div class="bloque tcentrado" style="left: 50%; top:10%; width: 100%; height: 10%;">
+            <h3 class="titulo">Completa el Puzzle antes de que se agote el tiempo</h3>
+        </div>
+        
+        <div class="bloque centrado canvas" style="width: 600px; height:600px; top:55%;">
+            <!-- SE CREAN POR CODIGO
+                <div class="pieza" id="1"></div>
+            !-->
+        </div>
+        
+        <div class="bloque tcentrado reloj" style="left:20%; top:20%">
+            0 seg
+        </div>
+        
+        <div class="pagina modal" id="timeout" >
+            <div class="contenido" style="height:auto; top:50%;">
+                <h1>Se acabó el tiempo</h1>
+            </div>
+            <div class="close"></div>
+        </div>
+        
+        <div class="pagina modal" id="completado" >
+            <div class="contenido" style="height:auto; top:50%;">
+                <h1>COMPLETADO !!!</h1>
+            </div>
+            <div class="close"></div>
+        </div>
+        
+    </div>
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+
+</html>

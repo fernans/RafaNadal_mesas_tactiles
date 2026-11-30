@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="window.location='../index.html'"></div>
+        
+        <div class="bloque" style="left:78%; top:47.9%; width:16%; height:80%;">
+            <form class="formulario" action="http://www.fundacionrafanadal.org/sport-xperience/" method="post">
+                <div style="text-align: right;">
+                    <div class="item"><input type="text" maxlength="30" id="nombre" name="nombre" editable="false"></div>
+                    <div class="item"><input type="text" maxlength="30" id="apellidos" name="apellidos" editable="false"></div>
+                    <div class="item">
+                        <select id="pais" name="pais">
+                            <option value="Africa">Africa</option>
+                            <option value="America">America</option>
+                            <option value="Austria">Austria</option>
+                            <option value="Belgium">Belgium</option>
+                            <option value="Czech Republic">Czech Republic</option>
+                            <option value="Denmark">Denmark</option>
+                            <option value="Europe">Europe</option>
+                            <option value="Findland">Findland</option>
+                            <option value="France">France</option>
+                            <option value="Germany">Germany</option>
+                            <option value="Greece">Greece</option>
+                            <option value="Holland">Holland</option>
+                            <option value="Ireland">Ireland</option>
+                            <option value="Italy">Italy</option>
+                            <option value="Japan">Japan</option>
+                            <option value="Luxembourg">Luxembourg</option>
+                            <option value="Norway">Norway</option>
+                            <option value="Poland">Poland</option>
+                            <option value="Portugal">Portugal</option>
+                            <option value="Russia">Russia</option>
+                            <option value="Spain" selected>Spain</option>
+                            <option value="Sweden">Sweden</option>
+                            <option value="Switzerland">Switzerland</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="USA">USA</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="item"><input type="email" maxlength="50" id="mail" name="mail" editable="false"></div>
+                </div>
+                <div>
+                    <div class="button" id="cancelar" disabled></div>
+                    <div class="button" id="aceptar"></div>
+                </div>
+            </form>
+        </div>
+        
+        <div class="bloque teclado" style="left:83.55%; top:52.2%;">
+            <div class="linea">
+                <div class="tecla">1</div>
+                <div class="tecla">2</div>
+                <div class="tecla">3</div>
+                <div class="tecla">4</div>
+                <div class="tecla">5</div>
+                <div class="tecla">6</div>
+                <div class="tecla">7</div>
+                <div class="tecla">8</div>
+                <div class="tecla">9</div>
+                <div class="tecla">0</div>
+                <div class="tecla" charcode="borrar"><-</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">q</div>
+                <div class="tecla">w</div>
+                <div class="tecla">e</div>
+                <div class="tecla">r</div>
+                <div class="tecla">t</div>
+                <div class="tecla">y</div>
+                <div class="tecla">u</div>
+                <div class="tecla">i</div>
+                <div class="tecla">o</div>
+                <div class="tecla">p</div>
+		<div class="tecla">ç</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">a</div>
+                <div class="tecla">s</div>
+                <div class="tecla">d</div>
+                <div class="tecla">f</div>
+                <div class="tecla">g</div>
+                <div class="tecla">h</div>
+                <div class="tecla">j</div>
+                <div class="tecla">k</div>
+                <div class="tecla">l</div>
+		<div class="tecla">ñ</div>
+                <div class="tecla">@</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">z</div>
+                <div class="tecla">x</div>
+                <div class="tecla">c</div>
+                <div class="tecla">v</div>
+                <div class="tecla">b</div>
+                <div class="tecla">n</div>
+                <div class="tecla">m</div>
+                <div class="tecla">,</div>
+                <div class="tecla">.</div>
+                <div class="tecla">-</div>
+		<div class="tecla">_</div>
+            </div>
+            <div class="linea">
+                <div class="tecla" style="height:20px; width:90%;"> </div>
+            </div>
+        </div>
+    </div>
+        
+    <div class="pagina modal" id="contenido" >
+        <div class="contenido">
+            <div id="mensaje"></div>
+        </div>
+        <div class="close"></div>
+    </div>
+        
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+    <script src="js/datos.js"></script>
+	<script src="/js/reset.js"></script>
+	<script>reset();</script>
+</html>

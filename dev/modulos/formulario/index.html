@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/fondo.png)">
+        <div class="bloque" id="volver" onclick="window.location='ranking.html'"></div>
+        
+        <div class="bloque tcentrado" style="left:50%; top:30%;">
+            <form class="formulario" action="direccion_envio.html" method="post">
+                <h1>Introduce tus datos</h1>
+                <div style="text-align: right;">
+                    <div class="item">Nombre: <input type="text" maxlength="30" id="nombre" name="nombre"></div>
+                    <div class="item">Apellidos: <input type="text" maxlength="30" id="apellidos" name="apellidos"></div>
+                    <div class="item">Nacionalidad:
+                        <select id="pais" name="pais">
+                            <option value="spain">Spain</option>
+                            <option value="france">France</option>
+                            <option value="italy">Italy</option>
+                            <option value="germany">Germany</option>
+                        </select>
+                    </div>
+                    <div class="item">E-mail: <input type="email" maxlength="30" id="mail" name="mail"></div>
+                    <div class="item">Repetir E-mail: <input type="email" maxlength="30" id="mail_confirm" name="mail_confirm"></div>
+                </div>
+                <div>
+                    <div class="button" id="cancelar">Cancelar</div>
+                    <div class="button" id="aceptar">Aceptar</div>
+                </div>
+            </form>
+        </div>
+        
+        <div class="bloque teclado" style="left:50%; top:75%;">
+            <div class="linea">
+                <div class="tecla">1</div>
+                <div class="tecla">2</div>
+                <div class="tecla">3</div>
+                <div class="tecla">4</div>
+                <div class="tecla">5</div>
+                <div class="tecla">6</div>
+                <div class="tecla">7</div>
+                <div class="tecla">8</div>
+                <div class="tecla">9</div>
+                <div class="tecla">0</div>
+                <div class="tecla" charcode="borrar"><-</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">q</div>
+                <div class="tecla">w</div>
+                <div class="tecla">e</div>
+                <div class="tecla">r</div>
+                <div class="tecla">t</div>
+                <div class="tecla">y</div>
+                <div class="tecla">u</div>
+                <div class="tecla">i</div>
+                <div class="tecla">o</div>
+                <div class="tecla">p</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">a</div>
+                <div class="tecla">s</div>
+                <div class="tecla">d</div>
+                <div class="tecla">f</div>
+                <div class="tecla">g</div>
+                <div class="tecla">h</div>
+                <div class="tecla">j</div>
+                <div class="tecla">k</div>
+                <div class="tecla">l</div>
+                <div class="tecla">@</div>
+            </div>
+            <div class="linea">
+                <div class="tecla">z</div>
+                <div class="tecla">x</div>
+                <div class="tecla">c</div>
+                <div class="tecla">v</div>
+                <div class="tecla">b</div>
+                <div class="tecla">n</div>
+                <div class="tecla">m</div>
+                <div class="tecla">,</div>
+                <div class="tecla">.</div>
+                <div class="tecla">-</div>
+            </div>
+        </div>
+    </div>
+        
+    <div class="pagina modal" id="contenido" >
+        <div class="contenido">
+            <div id="mensaje"></div>
+        </div>
+        <div class="close"></div>
+    </div>
+        
+</body>
+    
+    <script src="js/jquery.min.js"></script>
+    <script src="js/datos.js"></script>
+</html>

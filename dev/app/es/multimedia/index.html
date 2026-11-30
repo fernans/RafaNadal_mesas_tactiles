@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>::Cubensis::</title>
+
+	<link rel="stylesheet" href="../../css/styles.css">
+    <link rel="stylesheet" href="../../css/multimedia.css">
+</head>
+<body>    
+    <!-- BIENVENIDO -->
+    <div class="pagina" style="background-image: url(media/multimedia.png)">
+        <div class="bloque" id="volver" onclick="window.location='../index.html';"></div>
+        
+        <div class="multimedia seccion">
+            <div class="item" href="items/item1.mp4"></div>
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item1.png"></div>
+            <div class="item" href="items/item1.png"></div>
+        </div>
+        
+    </div>
+    
+    <div class="pagina modal" id="contenido" >
+        <div class="contenido">
+            <object></object>
+        </div>
+        <div class="close"></div>
+    </div>
+    <script src="../../js/jquery.min.js"></script>
+    <script>
+        $(function() {
+            var ventana=$("#contenido");
+            var contenido=ventana.find(".contenido");
+            var object=contenido.find("object");
+            
+            object.detach();
+            ventana.hide();
+            
+            $("#contenido .close").click(function(){
+                ventana.hide();
+                object.remove();
+            });
+            
+            $(".item").not("hueco").click(function(){
+                var href=$(this).attr("href");
+                if (href==undefined) return;
+                
+                object.attr("data",href);
+                
+                contenido.append(object);
+                ventana.show();
+            });
+        });
+
+    </script>
+</body>
+    
+</html>

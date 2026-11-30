@@ -1,0 +1,104 @@
+MESAS
+======
+
+La carpetas están en modo desarrollo, para que puedan modificarse los contenidos.
+(no están empaquetadas)
+
+comparten la carpeta \bin
+y cada mesa (instancia) tiene su propia carpeta
+[en instalación, será neceario copiar su carpeta de datos, la carpeta /bin y el archivo .bat]
+
+para cerrar cada app, pulsar Alt+F4
+
+-------------------------------------------------------------------------
+
+Existen las siguientes mesas:
+Fundación
+ - multimedia (8 elementos)
+ - historia (visualmente deberá llamarse "fundación")
+     [tiene 14 elementos, porque aún no están determinados cuantos son finalmente]
+ - descubre (visualmente deberá llamarse "proyectos")
+   - sabias que: (10 elementos) (visualmente deberá llamarse "proyectos")
+   - formulario (visualmente deberá llamarse "sumate")
+      [tiene campos: nombre, apellidos, pais, email, email_confirm]
+      [queda pendiente saber la ruta URL a la que se enviará el formulatio : POST ]
+
+Movistar_team (equipo movistar)
+ - multimedia (8 elementos)
+ - historia (8 elementos)
+ - descubre
+   - sabias que: (8 elementos)
+   - juega (trivial de 4 quesos, con 12 preguntas posibles) (sin ranking)
+
+Movistar_tenis (tenis rafa nadal)
+ - multimedia (8 elementos)
+ - historia (8 elementos)
+ - descubre
+   - sabias que: (8 elementos)
+   - juega (trivial de 4 quesos, con 12 preguntas posibles) (sin ranking)
+
+Ciclismo_ciclismo (ciclismo)
+ - multimedia (10 elementos)
+ - historia (10 elementos)
+ - descubre
+   - sabias que: (10 elementos)
+   - juega (trivial de 4 quesos, con 12 preguntas posibles) (sin ranking)
+
+Ciclismo_capmental (capacidad mental / cerebro / deporte y superación)
+ - multimedia (10 elementos)
+ - historia (10 elementos)
+ - descubre
+   - sabias que: (10 elementos)
+   - juega (trivial de 4 quesos, con 12 preguntas posibles) (sin ranking)
+
+Futbol_memoryN (5 copias separadas)
+ - historia (8 elementos)
+ - descubre
+   - sabias que: (8 elementos)
+   - juega (encontrar parejas 4x4 en 90")
+
+Futbol_puzzleN (5 copias separadas)
+ - historia (8 elementos)
+ - descubre
+   - sabias que: (8 elementos)
+   - juega (puzzle de desplazar pieza vacia 3x3 en 90")
+
+-------------------------------------------------------------------------
+
+Descripción de cada "tipo de contenido"
+
+Multimedia / Sabias que:
+se muestra un fondo, y sobre él areas pulsables
+repartidas en dos filas, centradas.
+cada elemento puede abrir:
+- directamente un archivo .jpg/.png/.mp4
+- un archivo .html complejo
+(recomiendo la opción de archivo directo -jpg/png/mp4)
+[al pulsar sobre este se cierra]
+
+Historia:
+se muestra un fondo, con una línea de tiempo centrada.
+Áreas pulsables se reparten a dos alturas (sobre y bajo la línea de tiempo)
+Existe la posibilidad de alternar areas pulsables y areas vacias
+(recomiendo tener la misma cantidad de áreas -pulsables/vacias- a cada lado de la línea de tiempo)
+Las áreas vacias son de la mitad de anchura que las pulsables.
+cada elemento puede abrir:
+- directamente un archivo .jpg/.png/.mp4
+- un archivo .html complejo
+(recomiendo la opción de archivo directo -jpg/png/mp4)
+[al pulsar sobre este se cierra]
+
+Formulario:
+muestra un formulario con los campos: nombre, apellidos, pais, email, email_confirm
+se remarca el elemento sobre el se que interactua
+se tiene un teclado en pantalla (para evitar el del S.O.)
+
+Menu (inicial / descubre)
+emplea una imagen de fondo y 3 areas pulsables
+(una al 25% de altura centrada, 2 al 50% de altura a 25%izqu y 75%izq)
+
+En todas estas pantallas se incluye un área pulsable de "Volver"
+(situada en la parte superior izquierda.
+
+
+

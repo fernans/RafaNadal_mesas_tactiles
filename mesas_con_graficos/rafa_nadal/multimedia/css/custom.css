@@ -1,0 +1,16 @@
+
+.multimedia.seccion {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+    justify-content: center;
+    width: 80%;
+    height: 80%; 
+    margin: 5% 10%;
+}
+
+.multimedia .item {
+    width: 100%;
+    height: 100%;
+    
+}

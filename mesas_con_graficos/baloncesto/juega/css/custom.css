@@ -1,0 +1,30 @@
+.titulo {
+    color:black;
+}
+
+.canvas {
+
+}
+
+body {
+    font-family: customFont;
+    font-size: 36pt;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: customFont;
+    src: url(../media/TJEVOLETTEA-THIN.OTF);
+}
+
+
+.pieza {
+    position: absolute;
+    background-image: url(../media/puzzle.png);
+    background-repeat: no-repeat;
+    background-position: -00px -00px;
+}
+
+.reloj {
+    color: white;
+}
